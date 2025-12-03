@@ -7,6 +7,11 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		07C3728C2EE0E0E80061A71F /* LuaSkin.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 4FB852342735B02400462DD0 /* LuaSkin.framework */; };
+		07C372932EE0E1FF0061A71F /* libsecitem.m in Sources */ = {isa = PBXBuildFile; fileRef = 07C372842EE0D93B0061A71F /* libsecitem.m */; };
+		07C372942EE0E2390061A71F /* libsecitem.dylib in Frameworks */ = {isa = PBXBuildFile; fileRef = 07C372922EE0E0E80061A71F /* libsecitem.dylib */; };
+		07C372982EE0E2BD0061A71F /* secitem.lua in Copy Extension Lua files */ = {isa = PBXBuildFile; fileRef = 07C372852EE0D93B0061A71F /* secitem.lua */; };
+		07C372992EE0E6FD0061A71F /* libsecitem.dylib in Copy Extension Dylibs */ = {isa = PBXBuildFile; fileRef = 07C372922EE0E0E80061A71F /* libsecitem.dylib */; settings = {ATTRIBUTES = (CodeSignOnCopy, ); }; };
 		220B882A27F8F954006C0B2B /* test_image.lua in Resources */ = {isa = PBXBuildFile; fileRef = 220B882927F8F954006C0B2B /* test_image.lua */; };
 		220B882C27F8F9A3006C0B2B /* HSimage.m in Sources */ = {isa = PBXBuildFile; fileRef = 220B882B27F8F9A3006C0B2B /* HSimage.m */; };
 		220E0B1A29B07EFA003B0BBD /* HSStreamDeckDevicePedal.h in Headers */ = {isa = PBXBuildFile; fileRef = 220E0B1829B07EFA003B0BBD /* HSStreamDeckDevicePedal.h */; };
@@ -623,6 +628,13 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		07C372962EE0E2390061A71F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 9445CA0319083251002568BB /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 07C372882EE0E0E80061A71F;
+			remoteInfo = secitem;
+		};
 		224BA33523D1EFB300487FDB /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = 9445CA0319083251002568BB /* Project object */;
@@ -1350,6 +1362,7 @@
 			dstPath = hs;
 			dstSubfolderSpec = 10;
 			files = (
+				07C372992EE0E6FD0061A71F /* libsecitem.dylib in Copy Extension Dylibs */,
 				D6C32CD627DDD811001AA22E /* libspaces.dylib in Copy Extension Dylibs */,
 				22C9154E27A1095200E650A2 /* librazer.dylib in Copy Extension Dylibs */,
 				4FCA05CD27678B410089A5FC /* libmarkdown.dylib in Copy Extension Dylibs */,
@@ -1453,6 +1466,7 @@
 			dstPath = extensions/hs;
 			dstSubfolderSpec = 7;
 			files = (
+				07C372982EE0E2BD0061A71F /* secitem.lua in Copy Extension Lua files */,
 				22C9155027A1099700E650A2 /* razer.lua in Copy Extension Lua files */,
 				4FCA05A0276767350089A5FC /* window_layout.lua in Copy Extension Lua files */,
 				4FF06129274AA7F400FB15D6 /* camera.lua in Copy Extension Lua files */,
@@ -1580,6 +1594,9 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		07C372842EE0D93B0061A71F /* libsecitem.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = libsecitem.m; path = extensions/secitem/libsecitem.m; sourceTree = SOURCE_ROOT; };
+		07C372852EE0D93B0061A71F /* secitem.lua */ = {isa = PBXFileReference; lastKnownFileType = text; name = secitem.lua; path = extensions/secitem/secitem.lua; sourceTree = SOURCE_ROOT; };
+		07C372922EE0E0E80061A71F /* libsecitem.dylib */ = {isa = PBXFileReference; explicitFileType = "compiled.mach-o.dylib"; includeInIndex = 0; path = libsecitem.dylib; sourceTree = BUILT_PRODUCTS_DIR; };
 		220B882927F8F954006C0B2B /* test_image.lua */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text; name = test_image.lua; path = extensions/image/test_image.lua; sourceTree = "<group>"; };
 		220B882B27F8F9A3006C0B2B /* HSimage.m */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.objc; path = HSimage.m; sourceTree = "<group>"; };
 		220E0B1829B07EFA003B0BBD /* HSStreamDeckDevicePedal.h */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.c.h; name = HSStreamDeckDevicePedal.h; path = extensions/streamdeck/HSStreamDeckDevicePedal.h; sourceTree = "<group>"; };
@@ -2143,6 +2160,14 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		07C3728B2EE0E0E80061A71F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07C3728C2EE0E0E80061A71F /* LuaSkin.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		224BA32B23D1ECA900487FDB /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -2704,6 +2729,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				07C372942EE0E2390061A71F /* libsecitem.dylib in Frameworks */,
 				4FB852382735B15200462DD0 /* LuaSkin.framework in Frameworks */,
 				394FD223913AE68B92126D37 /* libPods-Hammerspoon.a in Frameworks */,
 			);
@@ -2927,6 +2953,15 @@
 				75E2C8065BA22C7EA133713A /* Pods-Hammerspoon.profile.xcconfig */,
 			);
 			name = Pods;
+			sourceTree = "<group>";
+		};
+		07C372832EE0D8FE0061A71F /* secitem */ = {
+			isa = PBXGroup;
+			children = (
+				07C372842EE0D93B0061A71F /* libsecitem.m */,
+				07C372852EE0D93B0061A71F /* secitem.lua */,
+			);
+			path = secitem;
 			sourceTree = "<group>";
 		};
 		2213841E27A105520085CA24 /* razer */ = {
@@ -3580,6 +3615,7 @@
 				2213841E27A105520085CA24 /* razer */,
 				4F6689E21C288B8900E48AF1 /* redshift */,
 				4F6B3F471B73EF8A00B2A4DE /* screen */,
+				07C372832EE0D8FE0061A71F /* secitem */,
 				4F6B3F6D1B73F15A00B2A4DE /* settings */,
 				22EEC61624926DEA00BAE4DA /* serial */,
 				D61F4A251DCFA63800AEE223 /* sharing */,
@@ -4094,6 +4130,7 @@
 				4FCA05CA27678B100089A5FC /* libmarkdown.dylib */,
 				22C9154327A108F000E650A2 /* librazer.dylib */,
 				D6C32CCF27DDD47F001AA22E /* libspaces.dylib */,
+				07C372922EE0E0E80061A71F /* libsecitem.dylib */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -4391,6 +4428,13 @@
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
+		07C3728D2EE0E0E80061A71F /* Headers */ = {
+			isa = PBXHeadersBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		224BA32D23D1ECA900487FDB /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
@@ -5101,6 +5145,23 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
+		07C372882EE0E0E80061A71F /* secitem */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 07C3728E2EE0E0E80061A71F /* Build configuration list for PBXNativeTarget "secitem" */;
+			buildPhases = (
+				07C372892EE0E0E80061A71F /* Sources */,
+				07C3728B2EE0E0E80061A71F /* Frameworks */,
+				07C3728D2EE0E0E80061A71F /* Headers */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = secitem;
+			productName = alert;
+			productReference = 07C372922EE0E0E80061A71F /* libsecitem.dylib */;
+			productType = "com.apple.product-type.library.dynamic";
+		};
 		224BA32723D1ECA900487FDB /* websocket */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 224BA32E23D1ECA900487FDB /* Build configuration list for PBXNativeTarget "websocket" */;
@@ -6392,6 +6453,7 @@
 				4F70EEDE1B726D730025A7B3 /* PBXTargetDependency */,
 				4FBE2D181B72699100407788 /* PBXTargetDependency */,
 				4FBE2D021B72624A00407788 /* PBXTargetDependency */,
+				07C372972EE0E2390061A71F /* PBXTargetDependency */,
 			);
 			name = Hammerspoon;
 			productName = Hammerspoon;
@@ -6951,6 +7013,7 @@
 				22C9152527A108F000E650A2 /* razer */,
 				4F6B3F3A1B73EF4B00B2A4DE /* screen */,
 				4F6B3F4B1B73EFC100B2A4DE /* screenwatcher */,
+				07C372882EE0E0E80061A71F /* secitem */,
 				4F6B3F601B73F0E300B2A4DE /* settings */,
 				22EEC61924926E5100BAE4DA /* serial */,
 				D61F4A261DCFA67900AEE223 /* sharing */,
@@ -7180,6 +7243,14 @@
 /* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		07C372892EE0E0E80061A71F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				07C372932EE0E1FF0061A71F /* libsecitem.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		224BA32823D1ECA900487FDB /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -8040,6 +8111,11 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		07C372972EE0E2390061A71F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 07C372882EE0E0E80061A71F /* secitem */;
+			targetProxy = 07C372962EE0E2390061A71F /* PBXContainerItemProxy */;
+		};
 		224BA33623D1EFB300487FDB /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			target = 224BA32723D1ECA900487FDB /* websocket */;
@@ -8518,6 +8594,30 @@
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
+		07C3728F2EE0E0E80061A71F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4F0C1C77272F3EE9002CA157 /* Extensions-Base.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		07C372902EE0E0E80061A71F /* Profile */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4F0C1C77272F3EE9002CA157 /* Extensions-Base.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Profile;
+		};
+		07C372912EE0E0E80061A71F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4F0C1C77272F3EE9002CA157 /* Extensions-Base.xcconfig */;
+			buildSettings = {
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
 		224BA32F23D1ECA900487FDB /* Debug */ = {
 			isa = XCBuildConfiguration;
 			baseConfigurationReference = 4F0C1C77272F3EE9002CA157 /* Extensions-Base.xcconfig */;
@@ -11042,6 +11142,16 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		07C3728E2EE0E0E80061A71F /* Build configuration list for PBXNativeTarget "secitem" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				07C3728F2EE0E0E80061A71F /* Debug */,
+				07C372902EE0E0E80061A71F /* Profile */,
+				07C372912EE0E0E80061A71F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
 		224BA32E23D1ECA900487FDB /* Build configuration list for PBXNativeTarget "websocket" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
