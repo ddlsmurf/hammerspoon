@@ -80,7 +80,6 @@ static int target_deleteGenericPassword(lua_State* L) {
         (__bridge id)kSecClass:          (__bridge id)kSecClassGenericPassword,
         (__bridge id)kSecAttrService:    service,
         (__bridge id)kSecAttrAccount:    account,
-        (__bridge id)kSecReturnData:     @YES,
         (__bridge id)kSecMatchLimit:     (__bridge id)kSecMatchLimitOne,
     } ;
 
@@ -124,7 +123,7 @@ static int target_getGenericPassword(lua_State* L) {
         NSString *retrievedPwd = [[NSString alloc] initWithData:retrievedData
                                                        encoding:NSUTF8StringEncoding] ;
         [skin pushNSObject:retrievedPwd] ;
-    } if (copyStatus == errSecItemNotFound) {
+    } else if (copyStatus == errSecItemNotFound) {
         [skin pushNSObject:nil] ;
     } else {
         printSecError(copyStatus, @"SecItemCopyMatching (1)") ;
